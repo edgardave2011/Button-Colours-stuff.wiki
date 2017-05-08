@@ -1,3 +1,5 @@
+https://www.servicenowguru.com/system-ui/add-user-profile-photo-to-form/
+
 Add a user profile photo to a form
 
 There are times when it is helpful to just put a name with a face. In ServiceNow there are a couple places where a user photo might be stored but it’s not always intuitive how get at that photo in a way that can be helpful.
